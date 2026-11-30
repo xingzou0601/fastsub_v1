@@ -1,0 +1,24 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.so
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 打包生成文件
+build/
+dist/
+*.spec
+*.exe
+
+# 测试生成的媒体文件
+*.mp4
+*.mp3
+*.wav
+*.srt
+
+# 环境配置与密钥
+.env
